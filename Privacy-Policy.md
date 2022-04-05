@@ -1,4 +1,4 @@
-## AVNC Privacy policy
+## AVNC Privacy Policy
 
 
 AVNC is an open source Android application, released under the GPLv3 license.
